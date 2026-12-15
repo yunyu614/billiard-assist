@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">桌球辅助</string>
+    <string-array name="xposed_scope">
+        <item>cn.soulapp.android</item>
+    </string-array>
+</resources>
