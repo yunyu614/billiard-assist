@@ -4,8 +4,8 @@ package com.liancan.billiardx;
 public final class AppInfo {
     public static final String AUTHOR = "liancan";
     public static final String VERSION = "1.1.0";
-    public static final String GITHUB_USER = "https://github.com/liancan";
-    public static final String GITHUB_REPO = "https://github.com/liancan/billiard-assist";
+    public static final String GITHUB_USER = "https://github.com/yunyu614";
+    public static final String GITHUB_REPO = "https://github.com/yunyu614/billiard-assist";
     public static final String DISCLAIMER =
             "本模块仅用于学习 Android 逆向与 Xposed 框架开发，只做击球轨迹的数学预测，"
             + "不含自动瞄准、自动击球或任何修改对局数据的逻辑。"

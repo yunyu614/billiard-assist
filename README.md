@@ -2,8 +2,8 @@
 
 Soul App 内「桌球」小游戏的**击球轨迹辅助线**，独立 Xposed 模块，只做数学预测，不含自动击球。
 
-作者：**liancan** · <https://github.com/liancan>
-项目主页：<https://github.com/liancan/billiard-assist>
+作者：**liancan** · <https://github.com/yunyu614>
+项目主页：<https://github.com/yunyu614/billiard-assist>
 
 > 本项目与 Soul 官方无任何关联。仅供学习 Android 逆向与 Xposed 框架开发使用。
 
