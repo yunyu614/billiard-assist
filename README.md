@@ -103,3 +103,7 @@ responsible for any account penalty. Not affiliated with Soul.
 ## 许可
 
 [MIT](LICENSE) © 2026 liancan
+
+## 维护状态
+
+本项目为个人自用工具，低频维护；已发布版本见 [Releases](https://github.com/yunyu614/billiard-assist/releases)，问题可在 Issues 反馈，不保证及时修复。
